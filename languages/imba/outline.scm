@@ -1,41 +1,30 @@
 (class_declaration
-  [
-    "class"
-    "interface"
-    "mixin"
-  ] @context
-  name: (class_name) @name) @item
-
-(class_expression
   "class" @context
   name: (class_name) @name) @item
 
 (tag_declaration
-  [
-    "extend"
-    "global"
-    "local"
-    "declare"
-    "abstract"
-  ]? @context
   "tag" @context
-  name: (tag_type) @name) @item
+  name: (identifier) @name) @item
 
-(method_declaration
-  [
-    "def"
-    "get"
-    "set"
-    "constructor"
-  ] @context
+(mixin_declaration
+  "mixin" @context
+  name: (identifier) @name) @item
+
+(function_declaration
+  "def" @context
+  name: (identifier) @name) @item
+
+(method_definition
+  "def" @context
   name: (_) @name) @item
 
-(field_declaration
-  [
-    "prop"
-    "attr"
-    "let"
-    "const"
-    "isa"
-  ] @context
+(getter
+  "get" @context
   name: (_) @name) @item
+
+(setter
+  "set" @context
+  name: (_) @name) @item
+
+(field_definition
+  property: (_) @name) @item

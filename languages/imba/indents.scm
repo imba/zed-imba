@@ -10,11 +10,8 @@
 (arguments
   ")" @end) @indent
 
-(parameters
+(formal_parameters
   ")" @end) @indent
 
 (parenthesized_expression
   ")" @end) @indent
-
-(css_block) @indent
-
