@@ -11,5 +11,5 @@ name = "Imba Tags"
 languages = ["Imba"]
 
 [grammars.imba]
-repository = "https://github.com/imba/treesitter-imba"
-rev = "597c269b51da751bd9f7424f805007ec10493aa5"
+repository = "https://github.com/imba/tree-sitter-imba"
+rev = "19185dc5137c8fffe356bcada4b5d52cee5922c3"

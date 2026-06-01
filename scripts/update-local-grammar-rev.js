@@ -10,9 +10,9 @@ const useLocalRepository = args.includes("--local");
 const grammarRepoArg = args.find(arg => arg !== "--local");
 const grammarRepo = grammarRepoArg
   ? path.resolve(grammarRepoArg)
-  : path.resolve(extensionDir, "..", "treesitter-imba");
+  : path.resolve(extensionDir, "..", "tree-sitter-imba");
 const manifestPath = path.join(extensionDir, "extension.toml");
-const publicGrammarRepository = "https://github.com/imba/treesitter-imba";
+const publicGrammarRepository = "https://github.com/imba/tree-sitter-imba";
 
 function run(command, args, options = {}) {
   const result = childProcess.spawnSync(command, args, {
